@@ -2,8 +2,6 @@
 
 ## By Aaron Christophel <https://ATCnetz.de>
 
-### You can support my work via PayPal: <https://paypal.me/hoverboard1> this keeps projects like this coming
-
 ## Overview
 
 In this Repo you can find a custom firmware for the 88MZ100 ARM SOC, this Microcontroller is used in some E-Paper Price tags.
